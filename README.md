@@ -14,15 +14,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=750&lines=Full-Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js+%7C+MongoDB;Building+Modern+Web+Applications;Always+Learning+Something+New!" />
 </p>
 
-<p align="center">
-<a href="https://github.com/JannatRahman">
-<img src="https://komarev.com/ghpvc/?username=JannatRahman&label=Profile+Views&color=dc2626&style=for-the-badge"/>
-</a>
 
-<img src="https://img.shields.io/github/followers/JannatRahman?style=for-the-badge&logo=github&color=dc2626">
-
-<img src="https://img.shields.io/github/stars/JannatRahman?style=for-the-badge&logo=github&color=dc2626">
-</p>
 
 ---
 
