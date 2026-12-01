@@ -1,87 +1,136 @@
-<h1 align="center">Jannat Amila Rahman</h1>
 
 <p align="center">
-  <b>Full-Stack Web Developer</b> &nbsp;·&nbsp; React · Next.js · Node.js · MongoDB
+<img width="1740" height="624" alt="image" src="https://github.com/user-attachments/assets/679d0523-68a3-400b-ab78-c31123b2a948" />
+
 </p>
 
+
+
+<h1 align="center">
+  Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> I'm Jannat Amila Rahman
+</h1>
+
 <p align="center">
-  <a href="https://linkedin.com/in/jannat-amila-rahman"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:jannatrahman1290@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/JannatRahman"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=750&lines=Full-Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js+%7C+MongoDB;Building+Modern+Web+Applications;Always+Learning+Something+New!" />
 </p>
 
----
 
-## About
-
-I'm a full-stack web developer who builds scalable, user-focused web applications. I care about clean UI, thoughtful UX, and code that is easy to maintain.
-
-- 🔭 Currently learning: advanced **Next.js**, **TypeScript**, and scalable backend architecture
-- 🛠 Focus: end-to-end features, from database design and REST APIs to responsive interfaces
-- 📫 Open to: junior / entry-level full-stack opportunities and collaborations
 
 ---
 
-## Featured Project
+# 💫 About Me
 
-### BloodBridge
+💻 Full-Stack Web Developer passionate about creating scalable web applications.
 
-A blood donation platform that connects donors, volunteers, and recipients through secure, role-based access.
+🚀 I enjoy building products that solve real-world problems.
 
-| | |
-|---|---|
-| **Authentication** | Secure sign-up and login |
-| **Role-based access** | Separate permissions for donors, volunteers, and admins |
-| **Donation requests** | Create, manage, and track requests |
-| **Donor search** | Find matching donors by location and blood group |
-| **Payments** | Stripe integration for contributions |
-| **Design** | Fully responsive across devices |
+🌱 Currently learning advanced Next.js, TypeScript, and scalable backend architecture.
 
-**Stack:** React · Next.js · Node.js · Express · MongoDB
-
-<!-- Add your links below (replace the # with real URLs) -->
-[Live Demo](#) &nbsp;·&nbsp; [Source Code](#)
+❤️ Love clean UI, great UX, and writing maintainable code.
 
 ---
 
-## Tech Stack
+# 🚀 Featured Project
 
-**Frontend**
+## 🩸 BloodBridge
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+A modern blood donation platform connecting donors, volunteers, and recipients through secure role-based access.
 
-**Backend & Database**
+### Features
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+- 🔐 Authentication
+- 👥 RBAC
+- ❤️ Donation Requests
+- 📍 Smart Donor Search
+- 💳 Stripe Payments
+- 📱 Responsive Design
 
-**Tools**
+**Stack**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+React • Next.js • Node.js • Express • MongoDB
 
 ---
 
-## GitHub Activity
+# 🛠 Tech Stack
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JannatRahman&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JannatRahman&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
+
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,js,typescript,react,nextjs,nodejs,express,mongodb,firebase,git,github,vscode,postman,npm&perline=8"/>
+
 </p>
 
 ---
 
+# 📊 GitHub Stats
+
 <p align="center">
-  Thanks for visiting. Feel free to reach out!
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=JannatRahman&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=JannatRahman&theme=github-dark&hide_border=true"/>
+
 </p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JannatRahman&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=JannatRahman&theme=algolia&no-frame=true&margin-w=10&row=1"/>
+
+</p>
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/JannatRahman/JannatRahman/output/github-contribution-grid-snake.svg"/>
+
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://linkedin.com/in/jannat-amila-rahman">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:jannatrahman1290@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+<a href="https://github.com/JannatRahman">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
+
+</p>
+
+<h3 align="center">
+
+⭐ Thanks for visiting my profile ⭐
+
+</h3>
