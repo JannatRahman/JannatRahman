@@ -6,9 +6,17 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=3F72AF&center=true&vCenter=true&width=750&lines=Full-Stack+Web+Developer;Building+Modern+Web+Applications;React+%7C+Next.js+%7C+Node.js;Always+Learning+and+Growing" alt="Typing SVG" />
 </p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JannatRahman)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jannat-amila-rahman)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jannatrahman1290@gmail.com)
+<p align="center">
+  <a href="https://github.com/JannatRahman">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/jannat-amila-rahman">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jannatrahman1290@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
@@ -80,19 +88,27 @@ A comprehensive digital banking platform featuring separate experiences for cust
 
 **Programming Languages**
 
-![Skills](https://skillicons.dev/icons?i=js,ts,cpp,c,python&perline=8)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,cpp,c,python&perline=8" alt="Programming Languages" />
+</p>
 
 **Frontend Development**
 
-![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,redux&perline=8)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,redux&perline=8" alt="Frontend Technologies" />
+</p>
 
 **Backend & Database**
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&perline=8)
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&perline=8" alt="Backend and Database Technologies" />
+</p>
 
 **Tools & Platforms**
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel&perline=8)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel&perline=8" alt="Development Tools" />
+</p>
 
 ---
 
@@ -119,32 +135,24 @@ Clean Code · Problem Solving · Continuous Learning
 
 ## 📊 GitHub Statistics
 
-
-## 📊 GitHub Statistics
-
 <p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=JannatRahman&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=JannatRahman&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
   <img height="180" src="https://streak-stats.demolab.com?user=JannatRahman&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
+
+### 💻 Most Used Languages
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=JannatRahman&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
-
-
-Most Used Langueges
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JannatRahman&layout=compact&theme=github_dark&hide_border=true)
-
 ---
-
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/JannatRahman/JannatRahman/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/JannatRahman/JannatRahman/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </p>
-
 
 ---
 
@@ -152,12 +160,24 @@ Most Used Langueges
 
 I'm always interested in connecting with fellow developers, exploring new opportunities, and learning from the tech community.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JannatRahman)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jannat-amila-rahman)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jannatrahman1290@gmail.com)
+<p align="center">
+  <a href="https://github.com/JannatRahman">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/jannat-amila-rahman">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jannatrahman1290@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-*Keep learning, keep building, and keep pushing boundaries.* 🚀
+<p align="center">
+  <i>Keep learning, keep building, and keep pushing boundaries. 🚀</i>
+</p>
 
-⭐ **Thanks for visiting my profile!** ⭐
+<p align="center">
+  ⭐ <b>Thanks for visiting my profile!</b> ⭐
+</p>
