@@ -119,9 +119,18 @@ Clean Code · Problem Solving · Continuous Learning
 
 ## 📊 GitHub Statistics
 
-| GitHub Stats | GitHub Streak |
-|:---:|:---:|
-| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JannatRahman&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github) | ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JannatRahman&theme=github-dark-blue&hide_border=true) |
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=JannatRahman&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="180" src="https://streak-stats.demolab.com?user=JannatRahman&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=JannatRahman&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</p>
+
 
 
 Most Used Langueges
