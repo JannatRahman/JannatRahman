@@ -150,7 +150,9 @@ Clean Code · Problem Solving · Continuous Learning
 
 ## 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=JannatRahman&theme=github-dark&hide_border=true)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JannatRahman/JannatRahman/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
 
 ---
 
