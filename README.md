@@ -123,10 +123,6 @@ Clean Code · Problem Solving · Continuous Learning
 |:---:|:---:|
 | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JannatRahman&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github) | ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JannatRahman&theme=github-dark-blue&hide_border=true) |
 
-### Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JannatRahman&layout=compact&theme=github_dark&hide_border=true)
-
 ---
 
 ## 📈 Contribution Activity
