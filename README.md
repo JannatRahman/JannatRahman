@@ -152,7 +152,7 @@ Clean Code · Problem Solving · Continuous Learning
 
 <p align="center">
   <img
-    src="https://ghchart.rshah.org/3F72AF/JannatRahman"
+    src="https://ghchart.rshah.org/2ea44f/JannatRahman"
     alt="Jannat's GitHub Contribution Graph"
     width="100%"
   />
