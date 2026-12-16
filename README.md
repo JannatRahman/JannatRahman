@@ -151,7 +151,11 @@ Clean Code · Problem Solving · Continuous Learning
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/JannatRahman/JannatRahman/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+  <img
+    src="https://ghchart.rshah.org/3F72AF/JannatRahman"
+    alt="Jannat's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
 ---
