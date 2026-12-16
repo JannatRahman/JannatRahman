@@ -152,8 +152,8 @@ Clean Code · Problem Solving · Continuous Learning
 
 <p align="center">
   <img
-    src="https://ghchart.rshah.org/2ea44f/JannatRahman"
-    alt="Jannat's GitHub Contribution Graph"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JannatRahman&theme=github_dark"
+    alt="GitHub Contribution Activity"
     width="100%"
   />
 </p>
