@@ -86,12 +86,6 @@ A comprehensive digital banking platform featuring separate experiences for cust
 
 ## 🛠️ Tech Stack & Skills
 
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,cpp,c,python&perline=8" alt="Programming Languages" />
-</p>
-
 **Frontend Development**
 
 <p>
